@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from 'lucide-react';
+import { Github, Linkedin, Mail, Twitter } from 'lucide-react';
 import profile from '../photos/p.jpg';
 
 const Hero = () => {
@@ -50,6 +50,13 @@ const Hero = () => {
               aria-label="Email"
             >
               <Mail className="h-4 w-4" />
+            </a>
+            <a
+              href="https://x.com/nishant4o4"
+              className="text-zinc-500 transition-colors hover:text-zinc-900"
+              aria-label="Email"
+            >
+              <Twitter className="h-4 w-4" />
             </a>
             <span className="mx-1 text-zinc-300">|</span>
             <a

@@ -30,6 +30,14 @@ const Contact = () => {
         >
           GitHub
         </a>
+        <a
+          href="https://x.com/nishant4o4"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-lg border border-zinc-200 bg-white px-4 py-2 text-sm font-medium text-zinc-900 transition-colors hover:border-zinc-300"
+        >
+          Twitter
+        </a>
       </div>
 
       <p className="mt-10 border-t border-zinc-200 pt-6 text-center text-xs text-zinc-400">
