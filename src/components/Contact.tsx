@@ -1,24 +1,28 @@
 const Contact = () => {
   return (
-    <section id="contact" className="page-wrap">
-      <h2 className="section-title mb-5">Contact</h2>
-      <p className="text-sm leading-relaxed text-zinc-600">
-        Actively looking for full-time full stack or backend roles. If you're hiring someone who
-        writes clean code, thinks in systems, and shows up ready to contribute — let's talk.
-      </p>
-
-      <div className="mt-5 flex flex-wrap gap-3">
+    <section id="contact" className="page-wrap contact-section">
+      <div className="section-heading">
+        <span>04</span>
+        <h2>Contact</h2>
+      </div>
+      <div className="contact-card">
+        <p className="contact-lede">Have a team or product worth building?</p>
+        <p className="contact-copy">
+          I’m looking for full-time full stack or backend work where strong systems and clear
+          ownership matter.
+        </p>
+        <div className="contact-actions">
         <a
           href="mailto:nishant927472@gmail.com"
-          className="rounded-lg border border-zinc-200 bg-white px-4 py-2 text-sm font-medium text-zinc-900 transition-colors hover:border-zinc-300"
+          className="primary-button"
         >
-          Email me
+          Start a conversation
         </a>
         <a
           href="https://linkedin.com/in/nishant25kr"
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-lg border border-zinc-200 bg-white px-4 py-2 text-sm font-medium text-zinc-900 transition-colors hover:border-zinc-300"
+          className="quiet-link"
         >
           LinkedIn
         </a>
@@ -26,7 +30,7 @@ const Contact = () => {
           href="https://github.com/nishant25kr"
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-lg border border-zinc-200 bg-white px-4 py-2 text-sm font-medium text-zinc-900 transition-colors hover:border-zinc-300"
+          className="quiet-link"
         >
           GitHub
         </a>
@@ -34,13 +38,13 @@ const Contact = () => {
           href="https://x.com/nishant4o4"
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-lg border border-zinc-200 bg-white px-4 py-2 text-sm font-medium text-zinc-900 transition-colors hover:border-zinc-300"
+          className="quiet-link"
         >
           Twitter
         </a>
+        </div>
       </div>
-
-      <p className="mt-10 border-t border-zinc-200 pt-6 text-center text-xs text-zinc-400">
+      <p className="footer">
         © {new Date().getFullYear()} Nishant Kumar
       </p>
     </section>

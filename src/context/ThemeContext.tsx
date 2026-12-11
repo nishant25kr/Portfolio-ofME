@@ -11,14 +11,8 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState<Theme>(() => {
-    // Check for user preference in localStorage
     const savedTheme = localStorage.getItem('theme') as Theme | null;
-    // Check system preference if no saved preference
-    if (!savedTheme) {
-      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      return prefersDark ? 'dark' : 'light';
-    }
-    return savedTheme;
+    return savedTheme === 'dark' ? 'dark' : 'light';
   });
 
   useEffect(() => {

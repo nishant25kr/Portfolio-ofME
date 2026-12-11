@@ -29,26 +29,30 @@ const projects = [
 
 const Projects = () => {
   return (
-    <section id="projects" className="page-wrap mb-14">
-      <h2 className="section-title mb-5">Projects</h2>
-      <div className="space-y-3">
-        {projects.map((project) => (
+    <section id="projects" className="page-wrap content-section">
+      <div className="section-heading">
+        <span>02</span>
+        <h2>Selected work</h2>
+      </div>
+      <div className="project-list">
+        {projects.map((project, index) => (
           <a
             key={project.title}
             href={project.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="card group block"
+            className="project-row"
           >
-            <div className="flex items-start justify-between gap-3">
-              <div>
-                <p className="font-medium text-zinc-900 group-hover:underline">{project.title}</p>
-                <p className="mt-0.5 text-xs text-zinc-500">{project.tagline}</p>
-              </div>
-              <ArrowUpRight className="h-4 w-4 shrink-0 text-zinc-400 transition-colors group-hover:text-zinc-900" />
+            <span className="project-index">0{index + 1}</span>
+            <div className="project-main">
+              <h3>{project.title}</h3>
+              <p className="project-tagline">{project.tagline}</p>
+              <p className="project-description">{project.description}</p>
             </div>
-            <p className="mt-2 text-sm leading-relaxed text-zinc-600">{project.description}</p>
-            <p className="mt-2 text-xs text-zinc-500">{project.stack}</p>
+            <div className="project-meta">
+              <p>{project.stack}</p>
+              <ArrowUpRight aria-hidden="true" />
+            </div>
           </a>
         ))}
       </div>

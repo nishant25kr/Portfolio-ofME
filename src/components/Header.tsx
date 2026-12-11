@@ -1,3 +1,6 @@
+import { Moon, Sun } from 'lucide-react';
+import { useTheme } from '../context/ThemeContext';
+
 const navItems = [
   { name: 'Home', href: '#home' },
   { name: 'About', href: '#about' },
@@ -7,19 +10,29 @@ const navItems = [
 ];
 
 const Header = () => {
+  const { theme, toggleTheme } = useTheme();
+
   return (
-    <header className="fixed top-0 z-50 w-full border-b border-zinc-200/80 bg-[#fafafa]/90 backdrop-blur-sm">
-      <div className="page-wrap flex h-14 items-center justify-between gap-4">
-        <a href="#home" className="shrink-0 text-sm font-semibold text-zinc-900">
-          NK
+    <header className="site-header">
+      <div className="page-wrap flex h-16 items-center justify-between gap-5">
+        <a href="#home" className="mark" aria-label="Go to home">
+          <span>N</span>
         </a>
-        <nav className="flex items-center gap-4 overflow-x-auto sm:gap-6">
+        <nav className="flex items-center gap-5 overflow-x-auto sm:gap-7" aria-label="Primary navigation">
           {navItems.map((item) => (
             <a key={item.name} href={item.href} className="nav-link whitespace-nowrap">
               {item.name}
             </a>
           ))}
         </nav>
+        <button
+          type="button"
+          className="theme-button"
+          onClick={toggleTheme}
+          aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} theme`}
+        >
+          {theme === 'light' ? <Moon aria-hidden="true" /> : <Sun aria-hidden="true" />}
+        </button>
       </div>
     </header>
   );

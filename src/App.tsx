@@ -7,9 +7,9 @@ import Contact from './components/Contact';
 
 function App() {
   return (
-    <div className="min-h-screen bg-[#fafafa] text-zinc-900">
+    <div className="min-h-screen">
       <Header />
-      <main className="pb-16 pt-24">
+      <main>
         <Hero />
         <About />
         <Projects />

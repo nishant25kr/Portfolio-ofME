@@ -1,73 +1,75 @@
-import { Github, Linkedin, Mail, Twitter } from 'lucide-react';
-import profile from '../photos/p.jpg';
+import { ArrowDownRight, Github, Linkedin, Mail, Twitter } from 'lucide-react';
 
 const Hero = () => {
   return (
-    <section id="home" className="page-wrap mb-14">
-      <div className="flex items-start gap-4">
-        <img
-          src={profile}
-          alt="Nishant Kumar"
-          className="h-16 w-16 rounded-full border border-zinc-200 object-cover"
-        />
-        <div>
-          <h1 className="text-xl font-semibold text-zinc-900">Nishant Kumar</h1>
-          <p className="mt-0.5 text-sm text-zinc-600">
-            Full Stack Developer ·{' '}
-            <a
-              href="mailto:nishant927472@gmail.com"
-              className="underline decoration-zinc-300 underline-offset-2 hover:text-zinc-900"
-            >
-              nishant927472@gmail.com
-            </a>
-          </p>
-          <p className="mt-3 max-w-lg text-sm leading-relaxed text-zinc-600">
-            I build end-to-end web apps—from real-time multiplayer systems to AI-powered platforms.
-            Open to full-time roles where I can ship great products with a great team.
-          </p>
-          <div className="mt-4 flex items-center gap-3">
+    <section id="home" className="page-wrap hero-section">
+      <div className="hero-copy">
+        <p className="availability"><span aria-hidden="true" /> Open to full-time roles</p>
+        <h1>
+          Nishant Kumar
+          <span>Full stack developer</span>
+        </h1>
+        <p className="hero-lede">
+          I build reliable web systems where real-time interactions, clear interfaces,
+          and thoughtful engineering meet.
+        </p>
+        <div className="hero-actions">
+          <a href="#projects" className="primary-button">
+            View selected work
+            <ArrowDownRight aria-hidden="true" />
+          </a>
+          <a href="mailto:nishant927472@gmail.com" className="quiet-link">
+            nishant927472@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <aside className="hero-panel" aria-label="Current focus">
+        <div className="panel-topline">
+          <span>Now</span>
+          <span className="panel-index">01</span>
+        </div>
+        <div className="panel-content">
+          <p>Building systems that hold up under real use</p>
+          <div className="focus-list">
+            <span>Real-time systems</span>
+            <span>API architecture</span>
+            <span>AI workflows</span>
+          </div>
+        </div>
+        <div className="social-row" aria-label="Social links">
             <a
               href="https://github.com/nishant25kr"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-zinc-500 transition-colors hover:text-zinc-900"
               aria-label="GitHub"
             >
-              <Github className="h-4 w-4" />
+              <Github aria-hidden="true" />
             </a>
             <a
               href="https://linkedin.com/in/nishant25kr"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-zinc-500 transition-colors hover:text-zinc-900"
               aria-label="LinkedIn"
             >
-              <Linkedin className="h-4 w-4" />
+              <Linkedin aria-hidden="true" />
             </a>
             <a
               href="mailto:nishant927472@gmail.com"
-              className="text-zinc-500 transition-colors hover:text-zinc-900"
               aria-label="Email"
             >
-              <Mail className="h-4 w-4" />
+              <Mail aria-hidden="true" />
             </a>
             <a
               href="https://x.com/nishant4o4"
-              className="text-zinc-500 transition-colors hover:text-zinc-900"
-              aria-label="Email"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X"
             >
-              <Twitter className="h-4 w-4" />
+              <Twitter aria-hidden="true" />
             </a>
-            <span className="mx-1 text-zinc-300">|</span>
-            <a
-              href="#contact"
-              className="text-sm font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 hover:decoration-zinc-500"
-            >
-              Open to Work — Let's Talk
-            </a>
-          </div>
         </div>
-      </div>
+      </aside>
     </section>
   );
 };

@@ -9,28 +9,26 @@ const experience = {
 
 const About = () => {
   return (
-    <section id="about" className="page-wrap mb-14">
-      <h2 className="section-title mb-5">About</h2>
-      <p className="text-sm leading-relaxed text-zinc-600">
-        Final-year CSE student at Lovely Professional University. I like building systems that are
-        complex under the hood but simple to use. At Dhobi G, I shipped production-ready Django APIs
-        in real Agile sprints. Outside work, I build real-time chess, a Metaverse platform, and an
-        AI task assignment system to understand scale.
-      </p>
-
-      <div className="mt-6 border-t border-zinc-200 pt-6">
-        <h3 className="mb-4 text-sm font-semibold text-zinc-900">Experience</h3>
-        <div className="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between">
-          <div>
-            <p className="font-medium text-zinc-900">{experience.company}</p>
-            <p className="text-sm text-zinc-600">{experience.role}</p>
+    <section id="about" className="page-wrap content-section">
+      <div className="section-heading">
+        <span>01</span>
+        <h2>About</h2>
+      </div>
+      <div className="about-grid">
+        <p className="about-copy">
+          BTech graduate in Computer Science from Lovely Professional University. I like systems
+          that feel simple on the surface and stay dependable underneath.
+        </p>
+        <div className="experience-card">
+          <div className="experience-topline">
+            <div>
+              <p className="experience-company">{experience.company}</p>
+              <p className="experience-role">{experience.role}</p>
+            </div>
+            <p className="experience-meta">{experience.period}<span>{experience.location}</span></p>
           </div>
-          <div className="text-sm text-zinc-500 sm:text-right">
-            <p>{experience.period}</p>
-            <p>{experience.location}</p>
-          </div>
+          <p className="experience-description">{experience.description}</p>
         </div>
-        <p className="mt-3 text-sm leading-relaxed text-zinc-600">{experience.description}</p>
       </div>
     </section>
   );
