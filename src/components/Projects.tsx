@@ -2,28 +2,31 @@ import { ArrowUpRight } from 'lucide-react';
 
 const projects = [
   {
-    title: 'RealTime Chess Game',
-    tagline: 'Distributed real-time multiplayer system',
+    title: 'Coding Agent',
+    tagline: 'AI React App Builder',
+    period: 'Dec 2026',
     description:
-      'Multi-server chess with WebSockets, Redis queue, and PostgreSQL. Moves validated, queued, and persisted without slowing gameplay.',
-    stack: 'Node.js · React · WebSocket · Redis · PostgreSQL',
-    url: 'https://github.com/nishant25kr/chess',
-  },
-  {
-    title: 'MetaVerse Platform',
-    tagline: 'Multi-user virtual world',
-    description:
-      'Real-time presence and movement with modular HTTP, WebSocket, and database services. JWT auth and Prisma ORM.',
-    stack: 'Node.js · React · WebSocket · PostgreSQL · Prisma',
-    url: 'https://github.com/nishant25kr/meta-verse',
+      'Built a full-stack monorepo with a React frontend, Express services, and a shared PostgreSQL data layer. The message API validates prompts and project records before routing; an orchestrator assigns projects to worker nodes and forwards messages, while E2B sandboxes run previews and return preview URLs.',
+    stack: 'React · Express · E2B · Bun · PostgreSQL',
+    url: 'https://github.com/nishant25kr/Coding-agent',
   },
   {
     title: 'AI Interview Platform',
-    tagline: 'Voice-based technical interviews with Gemini Live',
+    tagline: 'Full-stack, real-time voice interviews',
+    period: 'Jul 2026',
     description:
-      'Pulls a candidate\'s GitHub profile to personalize questions, runs a real-time voice interview, then generates a hiring summary and score from the transcript.',
-    stack: 'React · Express · Bun · PostgreSQL · Prisma · Gemini Live API',
+      'Personalizes interviews with candidates’ public GitHub repositories and streams two-way audio between the browser and Gemini Live, with live transcription and persisted interview conversations. PostgreSQL-backed REST APIs support interview setup, automated post-interview summaries, and scoring. Docker Compose and Caddy package the frontend, API, and WebSocket services for deployment.',
+    stack: 'React · Express · Bun · WebSockets · PostgreSQL · Prisma',
     url: 'https://github.com/nishant25kr/AI-InterviewPlatform',
+  },
+  {
+    title: '2D-Meta Verse Platform',
+    tagline: 'Real-time multi-user metaverse',
+    period: 'Sep 2026',
+    description:
+      'Architected modular HTTP, WebSocket, and database services for a real-time multi-user platform. Built a secure Node.js and Express API for JWT authentication, user management, avatar selection, and virtual-space creation. A custom WebSocket server synchronizes movement and presence; PostgreSQL and Prisma store user data, spatial layouts, and entity coordinates.',
+    stack: 'Node.js · React · WebSocket · PostgreSQL · Prisma',
+    url: 'https://github.com/nishant25kr/Real-time-2D-Metaverse-platform',
   },
 ];
 
@@ -46,7 +49,7 @@ const Projects = () => {
             <span className="project-index">0{index + 1}</span>
             <div className="project-main">
               <h3>{project.title}</h3>
-              <p className="project-tagline">{project.tagline}</p>
+              <p className="project-tagline">{project.tagline} · {project.period}</p>
               <p className="project-description">{project.description}</p>
             </div>
             <div className="project-meta">
