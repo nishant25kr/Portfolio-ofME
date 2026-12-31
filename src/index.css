@@ -194,6 +194,22 @@
   box-shadow: 0 0 0 4px oklch(0.64 0.19 148 / 0.1);
 }
 
+.hero-heading {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero-portrait {
+  width: 158px;
+  aspect-ratio: 1;
+  flex: none;
+  border-radius: 14px;
+  object-fit: cover;
+  object-position: center 46%;
+  box-shadow: 0 0 0 1px var(--hair);
+}
+
 .hero-copy h1 {
   max-width: 760px;
   margin: 0;
@@ -670,6 +686,12 @@
     font-size: clamp(48px, 14vw, 72px);
   }
 
+  .hero-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
   .hero-panel {
     min-height: 280px;
   }
@@ -739,12 +761,25 @@
     padding-block: 44px 48px;
   }
 
+  .hero-heading {
+    align-items: center;
+    flex-direction: row;
+    gap: 14px;
+  }
+
+  .hero-portrait {
+    width: clamp(72px, 22vw, 88px);
+  }
+
   .hero-copy h1 {
-    font-size: 50px;
+    font-size: clamp(26px, 8.2vw, 36px);
+    line-height: 1;
   }
 
   .hero-copy h1 span {
-    font-size: 25px;
+    margin-top: 7px;
+    font-size: clamp(15px, 4.6vw, 20px);
+    line-height: 1.15;
   }
 
   .hero-lede {

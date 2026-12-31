@@ -1,14 +1,18 @@
 import { ArrowDownRight, Github, Linkedin, Mail, Twitter } from 'lucide-react';
+import portrait from '../photos/nishant-profile.jpg';
 
 const Hero = () => {
   return (
     <section id="home" className="page-wrap hero-section">
       <div className="hero-copy">
         <p className="availability"><span aria-hidden="true" /> Open to full-time roles</p>
-        <h1>
-          Nishant Kumar
-          <span>Full stack developer</span>
-        </h1>
+        <div className="hero-heading">
+          <img className="hero-portrait" src={portrait} alt="Nishant Kumar" />
+          <h1>
+            Nishant Kumar
+            <span>Full stack developer</span>
+          </h1>
+        </div>
         <p className="hero-lede">
           I build reliable web systems where real-time interactions, clear interfaces,
           and thoughtful engineering meet.
