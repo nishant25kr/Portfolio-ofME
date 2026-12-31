@@ -28,6 +28,15 @@ const projects = [
     stack: 'Node.js · React · WebSocket · PostgreSQL · Prisma',
     url: 'https://github.com/nishant25kr/Real-time-2D-Metaverse-platform',
   },
+  {
+    title: 'Jitsi Meet',
+    tagline: 'Open-source contributions',
+    period: '2026',
+    description:
+      'Contributed merged improvements for configurable transcription languages, readable dial-in room names, and end-to-end coverage of JaaS recording-start notifications.',
+    stack: 'React · TypeScript · JavaScript · E2E testing',
+    url: 'https://github.com/jitsi/jitsi-meet/pulls?q=is%3Apr+state%3Aclosed+author%3Anishant25kr',
+  },
 ];
 
 const Projects = () => {
